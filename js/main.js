@@ -74,4 +74,82 @@
 })();
 
 // 4. Keep the footer year current
-document.getElementById('year').textContent = new Date().getFullYear();
+const yearEl = document.getElementById('year');
+if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+// 5. Gallery page — filter tabs and photo viewer
+(function () {
+  const grid = document.querySelector('.gal-grid');
+  if (!grid) return;
+  const items = Array.from(grid.querySelectorAll('.gal-item'));
+  const tabs = document.querySelectorAll('.gal-tab');
+
+  tabs.forEach((tab) =>
+    tab.addEventListener('click', () => {
+      const filter = tab.dataset.filter;
+      tabs.forEach((t) => t.setAttribute('aria-pressed', String(t === tab)));
+      items.forEach((item) => {
+        item.hidden = filter !== 'all' && item.dataset.cat !== filter;
+        item.classList.add('is-visible');
+      });
+    })
+  );
+
+  const box = document.getElementById('lightbox');
+  const img = box.querySelector('.lb-img');
+  const text = box.querySelector('.lb-text');
+  const count = box.querySelector('.lb-count');
+  let list = [];
+  let index = 0;
+  let lastFocus = null;
+
+  function show(i) {
+    index = (i + list.length) % list.length;
+    const link = list[index].querySelector('a');
+    img.src = link.getAttribute('href');
+    img.alt = link.querySelector('img').alt;
+    text.textContent = link.dataset.caption;
+    count.textContent = (index + 1) + ' / ' + list.length;
+  }
+  function open(item) {
+    list = items.filter((el) => !el.hidden);
+    lastFocus = document.activeElement;
+    box.hidden = false;
+    document.body.style.overflow = 'hidden';
+    show(list.indexOf(item));
+    box.querySelector('.lb-close').focus();
+  }
+  function close() {
+    box.hidden = true;
+    document.body.style.overflow = '';
+    img.src = '';
+    if (lastFocus) lastFocus.focus();
+  }
+
+  items.forEach((item) =>
+    item.querySelector('a').addEventListener('click', (e) => {
+      e.preventDefault();
+      open(item);
+    })
+  );
+  box.querySelector('.lb-close').addEventListener('click', close);
+  box.querySelector('.lb-prev').addEventListener('click', () => show(index - 1));
+  box.querySelector('.lb-next').addEventListener('click', () => show(index + 1));
+  box.addEventListener('click', (e) => { if (e.target === box) close(); });
+  document.addEventListener('keydown', (e) => {
+    if (box.hidden) return;
+    if (e.key === 'Escape') close();
+    if (e.key === 'ArrowLeft') show(index - 1);
+    if (e.key === 'ArrowRight') show(index + 1);
+  });
+
+  // Swipe on phones
+  let startX = null;
+  box.addEventListener('touchstart', (e) => { startX = e.touches[0].clientX; }, { passive: true });
+  box.addEventListener('touchend', (e) => {
+    if (startX === null) return;
+    const dx = e.changedTouches[0].clientX - startX;
+    if (Math.abs(dx) > 50) show(index + (dx < 0 ? 1 : -1));
+    startX = null;
+  });
+})();

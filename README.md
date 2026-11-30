@@ -8,9 +8,11 @@ A simple static website (HTML + CSS + a little JavaScript). No build step needed
 ```
 al-loving-care-home/
 ├── index.html        ← all the page text
+├── gallery.html      ← photo gallery page (51 photos, filter tabs, photo viewer)
 ├── css/styles.css    ← colors (top of file), layout, hover animations
 ├── js/main.js        ← scroll fade-ins, mobile menu, contact form
 └── assets/images/    ← logo and photos
+    └── gallery/      ← full/ (large photos) and thumbs/ (grid previews)
 ```
 
 ## Before going live

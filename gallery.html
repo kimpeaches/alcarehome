@@ -1,0 +1,948 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>
+            Photo Gallery | A &amp; L Loving Care Home, Suisun City, CA
+        </title>
+        <meta
+            name="description"
+            content="Take a photo tour of A & L Loving Care Home, a licensed 6-bed RCFE in Suisun City, CA: bedrooms, bathrooms, living spaces, kitchen, and backyard."
+        />
+        <meta
+            property="og:title"
+            content="Photo Gallery | A & L Loving Care Home"
+        />
+        <meta
+            property="og:description"
+            content="Where your loved ones feel at home. Licensed 6-bed RCFE in Suisun City, CA. 24-hour care, 7 days a week."
+        />
+        <meta property="og:image" content="assets/images/exterior-hd.jpg" />
+        <link rel="icon" href="assets/images/favicon.png" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Josefin+Sans:wght@400;600&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" href="css/styles.css" />
+        <script>
+            document.documentElement.classList.add("js");
+        </script>
+    </head>
+    <body>
+        <!-- ================= HEADER ================= -->
+        <header class="site-header">
+            <div class="header-row">
+                <a class="brand" href="index.html">
+                    <img
+                        src="assets/images/logo.png"
+                        alt="A & L Loving Care Home logo"
+                    />
+                    <span class="brand-name"
+                        >A &amp; L Loving<small>CARE HOME</small></span
+                    >
+                </a>
+                <nav class="navlinks" aria-label="Main">
+                    <a href="index.html#about">About</a>
+                    <a href="index.html#services">Services</a>
+                    <a href="index.html#tour">Our Home</a>
+                    <a href="gallery.html" aria-current="page">Gallery</a>
+                    <a href="index.html#why">Why Us</a>
+                    <a href="index.html#contact">Contact</a>
+                </nav>
+                <a class="btn btn-gold header-cta" href="tel:7072073486"
+                    >Call 707-207-3486</a
+                >
+                <button
+                    class="menu-btn"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="mobile-nav"
+                    aria-label="Open menu"
+                >
+                    <svg
+                        width="22"
+                        height="22"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        aria-hidden="true"
+                    >
+                        <path d="M4 7h16M4 12h16M4 17h16" />
+                    </svg>
+                </button>
+            </div>
+            <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile">
+                <a href="index.html#about">About</a>
+                <a href="index.html#services">Services</a>
+                <a href="index.html#tour">Our Home</a>
+                <a href="gallery.html" aria-current="page">Gallery</a>
+                <a href="index.html#why">Why Us</a>
+                <a href="index.html#contact">Contact</a>
+                <a href="tel:7072073486">Call 707-207-3486</a>
+            </nav>
+            <div class="goldbar" aria-hidden="true"></div>
+        </header>
+
+        <main>
+            <!-- ================= PAGE HEADER ================= -->
+            <section class="page-hero">
+                <div class="container">
+                    <p class="eyebrow on-dark">Photo Gallery</p>
+                    <h1>
+                        Take a look <em class="goldtext">inside our home</em>
+                    </h1>
+                    <p class="lead">
+                        Bright bedrooms, accessible bathrooms, comfortable
+                        living spaces, and a peaceful backyard. Tap any photo to
+                        see it larger.
+                    </p>
+                </div>
+            </section>
+
+            <!-- ================= GALLERY ================= -->
+            <section class="section gal-section">
+                <div class="container">
+                    <div
+                        class="gal-tabs"
+                        role="group"
+                        aria-label="Filter photos by area"
+                    >
+                        <button
+                            type="button"
+                            class="gal-tab"
+                            data-filter="all"
+                            aria-pressed="true"
+                        >
+                            All Photos <span>51</span>
+                        </button>
+                        <button
+                            type="button"
+                            class="gal-tab"
+                            data-filter="outside"
+                            aria-pressed="false"
+                        >
+                            Outside &amp; Grounds <span>14</span>
+                        </button>
+                        <button
+                            type="button"
+                            class="gal-tab"
+                            data-filter="living"
+                            aria-pressed="false"
+                        >
+                            Living &amp; Dining <span>12</span>
+                        </button>
+                        <button
+                            type="button"
+                            class="gal-tab"
+                            data-filter="kitchen"
+                            aria-pressed="false"
+                        >
+                            Kitchen <span>2</span>
+                        </button>
+                        <button
+                            type="button"
+                            class="gal-tab"
+                            data-filter="bedrooms"
+                            aria-pressed="false"
+                        >
+                            Bedrooms <span>9</span>
+                        </button>
+                        <button
+                            type="button"
+                            class="gal-tab"
+                            data-filter="bathrooms"
+                            aria-pressed="false"
+                        >
+                            Bathrooms <span>5</span>
+                        </button>
+                        <button
+                            type="button"
+                            class="gal-tab"
+                            data-filter="more"
+                            aria-pressed="false"
+                        >
+                            Hallways &amp; More <span>9</span>
+                        </button>
+                    </div>
+                    <div class="gal-grid">
+                        <figure class="gal-item" data-cat="outside">
+                            <a
+                                href="assets/images/gallery/full/IMG_6023.jpg"
+                                data-caption="Front of the home at sunset"
+                                ><img
+                                    src="assets/images/gallery/thumbs/IMG_6023.jpg"
+                                    alt="Front of the home at sunset"
+                                    loading="lazy"
+                                    width="640"
+                                    height="427"
+                            /></a>
+                            <figcaption>Outside &amp; Grounds</figcaption>
+                        </figure>
+                        <figure class="gal-item" data-cat="outside">
+                            <a
+                                href="assets/images/gallery/full/IMG_6053.jpg"
+                                data-caption="Front of the home with three-car garage"
+                                ><img
+                                    src="assets/images/gallery/thumbs/IMG_6053.jpg"
+                                    alt="Front of the home with three-car garage"
+                                    loading="lazy"
+                                    width="640"
+                                    height="427"
+                            /></a>
+                            <figcaption>Outside &amp; Grounds</figcaption>
+                        </figure>
+                        <figure class="gal-item" data-cat="outside">
+                            <a
+                                href="assets/images/gallery/full/IMG_6048.jpg"
+                                data-caption="Street view with front lawn"
+                                ><img
+                                    src="assets/images/gallery/thumbs/IMG_6048.jpg"
+                                    alt="Street view with front lawn"
+                                    loading="lazy"
+                                    width="640"
+                                    height="427"
+                            /></a>
+                            <figcaption>Outside &amp; Grounds</figcaption>
+                        </figure>
+                        <figure class="gal-item" data-cat="outside">
+                            <a
+                                href="assets/images/gallery/full/IMG_6035.jpg"
+                                data-caption="Front lawn and garage"
+                                ><img
+                                    src="assets/images/gallery/thumbs/IMG_6035.jpg"
+                                    alt="Front lawn and garage"
+                                    loading="lazy"
+                                    width="640"
+                                    height="427"
+                            /></a>
+                            <figcaption>Outside &amp; Grounds</figcaption>
+                        </figure>
+                        <figure class="gal-item" data-cat="outside">
+                            <a
+                                href="assets/images/gallery/full/IMG_6030.jpg"
+                                data-caption="Front door and porch bench"
+                                ><img
+                                    src="assets/images/gallery/thumbs/IMG_6030.jpg"
+                                    alt="Front door and porch bench"
+                                    loading="lazy"
+                                    width="640"
+                                    height="427"
+                            /></a>
+                            <figcaption>Outside &amp; Grounds</figcaption>
+                        </figure>
+                        <figure class="gal-item" data-cat="outside">
+                            <a
+                                href="assets/images/gallery/full/IMG_6019.jpg"
+                                data-caption="Covered front porch looking out to the street"
+                                ><img
+                                    src="assets/images/gallery/thumbs/IMG_6019.jpg"
+                                    alt="Covered front porch looking out to the street"
+                                    loading="lazy"
+                                    width="640"
+                                    height="427"
+                            /></a>
+                            <figcaption>Outside &amp; Grounds</figcaption>
+                        </figure>
+                        <figure class="gal-item" data-cat="outside">
+                            <a
+                                href="assets/images/gallery/full/IMG_6026.jpg"
+                                data-caption="Covered front porch with garden"
+                                ><img
+                                    src="assets/images/gallery/thumbs/IMG_6026.jpg"
+                                    alt="Covered front porch with garden"
+                                    loading="lazy"
+                                    width="640"
+                                    height="427"
+                            /></a>
+                            <figcaption>Outside &amp; Grounds</figcaption>
+                        </figure>
+                        <figure class="gal-item" data-cat="outside">
+                            <a
+                                href="assets/images/gallery/full/IMG_6020.jpg"
+                                data-caption="Backyard patio with outdoor table"
+                                ><img
+                                    src="assets/images/gallery/thumbs/IMG_6020.jpg"
+                                    alt="Backyard patio with outdoor table"
+                                    loading="lazy"
+                                    width="640"
+                                    height="427"
+                            /></a>
+                            <figcaption>Outside &amp; Grounds</figcaption>
+                        </figure>
+                        <figure class="gal-item" data-cat="outside">
+                            <a
+                                href="assets/images/gallery/full/IMG_6063.jpg"
+                                data-caption="Back of the home and patio"
+                                ><img
+                                    src="assets/images/gallery/thumbs/IMG_6063.jpg"
+                                    alt="Back of the home and patio"
+                                    loading="lazy"
+                                    width="640"
+                                    height="427"
+                            /></a>
+                            <figcaption>Outside &amp; Grounds</figcaption>
+                        </figure>
+                        <figure class="gal-item" data-cat="outside">
+                            <a
+                                href="assets/images/gallery/full/IMG_6040.jpg"
+                                data-caption="Shaded backyard patio"
+                                ><img
+                                    src="assets/images/gallery/thumbs/IMG_6040.jpg"
+                                    alt="Shaded backyard patio"
+                                    loading="lazy"
+                                    width="640"
+                                    height="427"
+                            /></a>
+                            <figcaption>Outside &amp; Grounds</figcaption>
+                        </figure>
+                        <figure class="gal-item" data-cat="outside">
+                            <a
+                                href="assets/images/gallery/full/IMG_6046.jpg"
+                                data-caption="Side yard with lawn and trees"
+                                ><img
+                                    src="assets/images/gallery/thumbs/IMG_6046.jpg"
+                                    alt="Side yard with lawn and trees"
+                                    loading="lazy"
+                                    width="640"
+                                    height="427"
+                            /></a>
+                            <figcaption>Outside &amp; Grounds</figcaption>
+                        </figure>
+                        <figure class="gal-item" data-cat="outside">
+                            <a
+                                href="assets/images/gallery/full/IMG_6049.jpg"
+                                data-caption="Back of the home and yard"
+                                ><img
+                                    src="assets/images/gallery/thumbs/IMG_6049.jpg"
+                                    alt="Back of the home and yard"
+                                    loading="lazy"
+                                    width="640"
+                                    height="427"
+                            /></a>
+                            <figcaption>Outside &amp; Grounds</figcaption>
+                        </figure>
+                        <figure class="gal-item" data-cat="outside">
+                            <a
+                                href="assets/images/gallery/full/IMG_6029.jpg"
+                                data-caption="Side entrance with wheelchair ramp"
+                                ><img
+                                    src="assets/images/gallery/thumbs/IMG_6029.jpg"
+                                    alt="Side entrance with wheelchair ramp"
+                                    loading="lazy"
+                                    width="640"
+                                    height="427"
+                            /></a>
+                            <figcaption>Outside &amp; Grounds</figcaption>
+                        </figure>
+                        <figure class="gal-item" data-cat="outside">
+                            <a
+                                href="assets/images/gallery/full/IMG_6038.jpg"
+                                data-caption="Wheelchair ramp and side entrance"
+                                ><img
+                                    src="assets/images/gallery/thumbs/IMG_6038.jpg"
+                                    alt="Wheelchair ramp and side entrance"
+                                    loading="lazy"
+                                    width="640"
+                                    height="427"
+                            /></a>
+                            <figcaption>Outside &amp; Grounds</figcaption>
+                        </figure>
+                        <figure class="gal-item" data-cat="living">
+                            <a
+                                href="assets/images/gallery/full/IMG_6017.jpg"
+                                data-caption="Living room with dining area"
+                                ><img
+                                    src="assets/images/gallery/thumbs/IMG_6017.jpg"
+                                    alt="Living room with dining area"
+                                    loading="lazy"
+                                    width="640"
+                                    height="427"
+                            /></a>
+                            <figcaption>Living &amp; Dining</figcaption>
+                        </figure>
+                        <figure class="gal-item" data-cat="living">
+                            <a
+                                href="assets/images/gallery/full/IMG_6028.jpg"
+                                data-caption="Living room and dining area"
+                                ><img
+                                    src="assets/images/gallery/thumbs/IMG_6028.jpg"
+                                    alt="Living room and dining area"
+                                    loading="lazy"
+                                    width="640"
+                                    height="427"
+                            /></a>
+                            <figcaption>Living &amp; Dining</figcaption>
+                        </figure>
+                        <figure class="gal-item" data-cat="living">
+                            <a
+                                href="assets/images/gallery/full/IMG_6036.jpg"
+                                data-caption="Dining table by the windows"
+                                ><img
+                                    src="assets/images/gallery/thumbs/IMG_6036.jpg"
+                                    alt="Dining table by the windows"
+                                    loading="lazy"
+                                    width="640"
+                                    height="427"
+                            /></a>
+                            <figcaption>Living &amp; Dining</figcaption>
+                        </figure>
+                        <figure class="gal-item" data-cat="living">
+                            <a
+                                href="assets/images/gallery/full/IMG_6018.jpg"
+                                data-caption="Dining area and sitting room"
+                                ><img
+                                    src="assets/images/gallery/thumbs/IMG_6018.jpg"
+                                    alt="Dining area and sitting room"
+                                    loading="lazy"
+                                    width="640"
+                                    height="427"
+                            /></a>
+                            <figcaption>Living &amp; Dining</figcaption>
+                        </figure>
+                        <figure class="gal-item" data-cat="living">
+                            <a
+                                href="assets/images/gallery/full/IMG_6033.jpg"
+                                data-caption="Sitting room with sofa and armchair"
+                                ><img
+                                    src="assets/images/gallery/thumbs/IMG_6033.jpg"
+                                    alt="Sitting room with sofa and armchair"
+                                    loading="lazy"
+                                    width="640"
+                                    height="427"
+                            /></a>
+                            <figcaption>Living &amp; Dining</figcaption>
+                        </figure>
+                        <figure class="gal-item" data-cat="living">
+                            <a
+                                href="assets/images/gallery/full/IMG_6032.jpg"
+                                data-caption="Family room with high ceilings"
+                                ><img
+                                    src="assets/images/gallery/thumbs/IMG_6032.jpg"
+                                    alt="Family room with high ceilings"
+                                    loading="lazy"
+                                    width="640"
+                                    height="427"
+                            /></a>
+                            <figcaption>Living &amp; Dining</figcaption>
+                        </figure>
+                        <figure class="gal-item" data-cat="living">
+                            <a
+                                href="assets/images/gallery/full/IMG_6037.jpg"
+                                data-caption="Family room opening to the kitchen"
+                                ><img
+                                    src="assets/images/gallery/thumbs/IMG_6037.jpg"
+                                    alt="Family room opening to the kitchen"
+                                    loading="lazy"
+                                    width="640"
+                                    height="427"
+                            /></a>
+                            <figcaption>Living &amp; Dining</figcaption>
+                        </figure>
+                        <figure class="gal-item" data-cat="living">
+                            <a
+                                href="assets/images/gallery/full/IMG_6072.jpg"
+                                data-caption="Family room with fireplace and TV"
+                                ><img
+                                    src="assets/images/gallery/thumbs/IMG_6072.jpg"
+                                    alt="Family room with fireplace and TV"
+                                    loading="lazy"
+                                    width="640"
+                                    height="427"
+                            /></a>
+                            <figcaption>Living &amp; Dining</figcaption>
+                        </figure>
+                        <figure class="gal-item" data-cat="living">
+                            <a
+                                href="assets/images/gallery/full/IMG_6079.jpg"
+                                data-caption="Family room, kitchen, and fireplace"
+                                ><img
+                                    src="assets/images/gallery/thumbs/IMG_6079.jpg"
+                                    alt="Family room, kitchen, and fireplace"
+                                    loading="lazy"
+                                    width="640"
+                                    height="427"
+                            /></a>
+                            <figcaption>Living &amp; Dining</figcaption>
+                        </figure>
+                        <figure class="gal-item" data-cat="living">
+                            <a
+                                href="assets/images/gallery/full/IMG_6078.jpg"
+                                data-caption="Sitting room by the front entry"
+                                ><img
+                                    src="assets/images/gallery/thumbs/IMG_6078.jpg"
+                                    alt="Sitting room by the front entry"
+                                    loading="lazy"
+                                    width="640"
+                                    height="427"
+                            /></a>
+                            <figcaption>Living &amp; Dining</figcaption>
+                        </figure>
+                        <figure class="gal-item" data-cat="living">
+                            <a
+                                href="assets/images/gallery/full/IMG_6083.jpg"
+                                data-caption="Hallway view into the living and dining area"
+                                ><img
+                                    src="assets/images/gallery/thumbs/IMG_6083.jpg"
+                                    alt="Hallway view into the living and dining area"
+                                    loading="lazy"
+                                    width="640"
+                                    height="427"
+                            /></a>
+                            <figcaption>Living &amp; Dining</figcaption>
+                        </figure>
+                        <figure class="gal-item" data-cat="living">
+                            <a
+                                href="assets/images/gallery/full/IMG_6071.jpg"
+                                data-caption="Open view from the hallway to the dining area"
+                                ><img
+                                    src="assets/images/gallery/thumbs/IMG_6071.jpg"
+                                    alt="Open view from the hallway to the dining area"
+                                    loading="lazy"
+                                    width="640"
+                                    height="427"
+                            /></a>
+                            <figcaption>Living &amp; Dining</figcaption>
+                        </figure>
+                        <figure class="gal-item" data-cat="kitchen">
+                            <a
+                                href="assets/images/gallery/full/IMG_6088.jpg"
+                                data-caption="Kitchen with stainless steel appliances"
+                                ><img
+                                    src="assets/images/gallery/thumbs/IMG_6088.jpg"
+                                    alt="Kitchen with stainless steel appliances"
+                                    loading="lazy"
+                                    width="640"
+                                    height="427"
+                            /></a>
+                            <figcaption>Kitchen</figcaption>
+                        </figure>
+                        <figure class="gal-item" data-cat="kitchen">
+                            <a
+                                href="assets/images/gallery/full/IMG_6064.jpg"
+                                data-caption="Kitchen with sliding door to the patio"
+                                ><img
+                                    src="assets/images/gallery/thumbs/IMG_6064.jpg"
+                                    alt="Kitchen with sliding door to the patio"
+                                    loading="lazy"
+                                    width="640"
+                                    height="427"
+                            /></a>
+                            <figcaption>Kitchen</figcaption>
+                        </figure>
+                        <figure class="gal-item" data-cat="bedrooms">
+                            <a
+                                href="assets/images/gallery/full/IMG_6031.jpg"
+                                data-caption="Shared bedroom with two beds and garden views"
+                                ><img
+                                    src="assets/images/gallery/thumbs/IMG_6031.jpg"
+                                    alt="Shared bedroom with two beds and garden views"
+                                    loading="lazy"
+                                    width="640"
+                                    height="427"
+                            /></a>
+                            <figcaption>Bedrooms</figcaption>
+                        </figure>
+                        <figure class="gal-item" data-cat="bedrooms">
+                            <a
+                                href="assets/images/gallery/full/IMG_6021.jpg"
+                                data-caption="Shared bedroom with seating area"
+                                ><img
+                                    src="assets/images/gallery/thumbs/IMG_6021.jpg"
+                                    alt="Shared bedroom with seating area"
+                                    loading="lazy"
+                                    width="640"
+                                    height="427"
+                            /></a>
+                            <figcaption>Bedrooms</figcaption>
+                        </figure>
+                        <figure class="gal-item" data-cat="bedrooms">
+                            <a
+                                href="assets/images/gallery/full/IMG_6080.jpg"
+                                data-caption="Bright shared bedroom"
+                                ><img
+                                    src="assets/images/gallery/thumbs/IMG_6080.jpg"
+                                    alt="Bright shared bedroom"
+                                    loading="lazy"
+                                    width="640"
+                                    height="427"
+                            /></a>
+                            <figcaption>Bedrooms</figcaption>
+                        </figure>
+                        <figure class="gal-item" data-cat="bedrooms">
+                            <a
+                                href="assets/images/gallery/full/IMG_6054.jpg"
+                                data-caption="Shared bedroom with high ceilings"
+                                ><img
+                                    src="assets/images/gallery/thumbs/IMG_6054.jpg"
+                                    alt="Shared bedroom with high ceilings"
+                                    loading="lazy"
+                                    width="640"
+                                    height="427"
+                            /></a>
+                            <figcaption>Bedrooms</figcaption>
+                        </figure>
+                        <figure class="gal-item" data-cat="bedrooms">
+                            <a
+                                href="assets/images/gallery/full/IMG_6086.jpg"
+                                data-caption="Shared bedroom with two beds"
+                                ><img
+                                    src="assets/images/gallery/thumbs/IMG_6086.jpg"
+                                    alt="Shared bedroom with two beds"
+                                    loading="lazy"
+                                    width="640"
+                                    height="427"
+                            /></a>
+                            <figcaption>Bedrooms</figcaption>
+                        </figure>
+                        <figure class="gal-item" data-cat="bedrooms">
+                            <a
+                                href="assets/images/gallery/full/IMG_6024.jpg"
+                                data-caption="Private bedroom with garden view"
+                                ><img
+                                    src="assets/images/gallery/thumbs/IMG_6024.jpg"
+                                    alt="Private bedroom with garden view"
+                                    loading="lazy"
+                                    width="640"
+                                    height="427"
+                            /></a>
+                            <figcaption>Bedrooms</figcaption>
+                        </figure>
+                        <figure class="gal-item" data-cat="bedrooms">
+                            <a
+                                href="assets/images/gallery/full/IMG_6057.jpg"
+                                data-caption="Bedroom with closet and wall art"
+                                ><img
+                                    src="assets/images/gallery/thumbs/IMG_6057.jpg"
+                                    alt="Bedroom with closet and wall art"
+                                    loading="lazy"
+                                    width="640"
+                                    height="427"
+                            /></a>
+                            <figcaption>Bedrooms</figcaption>
+                        </figure>
+                        <figure class="gal-item" data-cat="bedrooms">
+                            <a
+                                href="assets/images/gallery/full/IMG_6044.jpg"
+                                data-caption="Private bedroom with exit door"
+                                ><img
+                                    src="assets/images/gallery/thumbs/IMG_6044.jpg"
+                                    alt="Private bedroom with exit door"
+                                    loading="lazy"
+                                    width="640"
+                                    height="427"
+                            /></a>
+                            <figcaption>Bedrooms</figcaption>
+                        </figure>
+                        <figure class="gal-item" data-cat="bedrooms">
+                            <a
+                                href="assets/images/gallery/full/IMG_6070.jpg"
+                                data-caption="Private bedroom with exit door and window"
+                                ><img
+                                    src="assets/images/gallery/thumbs/IMG_6070.jpg"
+                                    alt="Private bedroom with exit door and window"
+                                    loading="lazy"
+                                    width="640"
+                                    height="427"
+                            /></a>
+                            <figcaption>Bedrooms</figcaption>
+                        </figure>
+                        <figure class="gal-item" data-cat="bathrooms">
+                            <a
+                                href="assets/images/gallery/full/IMG_6067.jpg"
+                                data-caption="Bathroom with walk-in shower and grab bars"
+                                ><img
+                                    src="assets/images/gallery/thumbs/IMG_6067.jpg"
+                                    alt="Bathroom with walk-in shower and grab bars"
+                                    loading="lazy"
+                                    width="640"
+                                    height="427"
+                            /></a>
+                            <figcaption>Bathrooms</figcaption>
+                        </figure>
+                        <figure class="gal-item" data-cat="bathrooms">
+                            <a
+                                href="assets/images/gallery/full/IMG_6075.jpg"
+                                data-caption="Bathroom with walk-in shower, shower chair, and tub"
+                                ><img
+                                    src="assets/images/gallery/thumbs/IMG_6075.jpg"
+                                    alt="Bathroom with walk-in shower, shower chair, and tub"
+                                    loading="lazy"
+                                    width="640"
+                                    height="427"
+                            /></a>
+                            <figcaption>Bathrooms</figcaption>
+                        </figure>
+                        <figure class="gal-item" data-cat="bathrooms">
+                            <a
+                                href="assets/images/gallery/full/IMG_6073.jpg"
+                                data-caption="Bathroom with double vanity"
+                                ><img
+                                    src="assets/images/gallery/thumbs/IMG_6073.jpg"
+                                    alt="Bathroom with double vanity"
+                                    loading="lazy"
+                                    width="640"
+                                    height="427"
+                            /></a>
+                            <figcaption>Bathrooms</figcaption>
+                        </figure>
+                        <figure class="gal-item" data-cat="bathrooms">
+                            <a
+                                href="assets/images/gallery/full/IMG_6085.jpg"
+                                data-caption="Bathroom with vanity"
+                                ><img
+                                    src="assets/images/gallery/thumbs/IMG_6085.jpg"
+                                    alt="Bathroom with vanity"
+                                    loading="lazy"
+                                    width="640"
+                                    height="427"
+                            /></a>
+                            <figcaption>Bathrooms</figcaption>
+                        </figure>
+                        <figure class="gal-item" data-cat="bathrooms">
+                            <a
+                                href="assets/images/gallery/full/IMG_6089.jpg"
+                                data-caption="Bathroom with skylight"
+                                ><img
+                                    src="assets/images/gallery/thumbs/IMG_6089.jpg"
+                                    alt="Bathroom with skylight"
+                                    loading="lazy"
+                                    width="640"
+                                    height="427"
+                            /></a>
+                            <figcaption>Bathrooms</figcaption>
+                        </figure>
+                        <figure class="gal-item" data-cat="more">
+                            <a
+                                href="assets/images/gallery/full/IMG_6082.jpg"
+                                data-caption="Front entry and foyer"
+                                ><img
+                                    src="assets/images/gallery/thumbs/IMG_6082.jpg"
+                                    alt="Front entry and foyer"
+                                    loading="lazy"
+                                    width="640"
+                                    height="427"
+                            /></a>
+                            <figcaption>Hallways &amp; More</figcaption>
+                        </figure>
+                        <figure class="gal-item" data-cat="more">
+                            <a
+                                href="assets/images/gallery/full/IMG_6066.jpg"
+                                data-caption="Hallway to the bedrooms"
+                                ><img
+                                    src="assets/images/gallery/thumbs/IMG_6066.jpg"
+                                    alt="Hallway to the bedrooms"
+                                    loading="lazy"
+                                    width="640"
+                                    height="427"
+                            /></a>
+                            <figcaption>Hallways &amp; More</figcaption>
+                        </figure>
+                        <figure class="gal-item" data-cat="more">
+                            <a
+                                href="assets/images/gallery/full/IMG_6090.jpg"
+                                data-caption="Hallway with bedroom and bathroom"
+                                ><img
+                                    src="assets/images/gallery/thumbs/IMG_6090.jpg"
+                                    alt="Hallway with bedroom and bathroom"
+                                    loading="lazy"
+                                    width="640"
+                                    height="427"
+                            /></a>
+                            <figcaption>Hallways &amp; More</figcaption>
+                        </figure>
+                        <figure class="gal-item" data-cat="more">
+                            <a
+                                href="assets/images/gallery/full/IMG_6092.jpg"
+                                data-caption="Walk-in closet"
+                                ><img
+                                    src="assets/images/gallery/thumbs/IMG_6092.jpg"
+                                    alt="Walk-in closet"
+                                    loading="lazy"
+                                    width="640"
+                                    height="427"
+                            /></a>
+                            <figcaption>Hallways &amp; More</figcaption>
+                        </figure>
+                        <figure class="gal-item" data-cat="more">
+                            <a
+                                href="assets/images/gallery/full/IMG_6059.jpg"
+                                data-caption="Closet with shelving"
+                                ><img
+                                    src="assets/images/gallery/thumbs/IMG_6059.jpg"
+                                    alt="Closet with shelving"
+                                    loading="lazy"
+                                    width="640"
+                                    height="427"
+                            /></a>
+                            <figcaption>Hallways &amp; More</figcaption>
+                        </figure>
+                        <figure class="gal-item" data-cat="more">
+                            <a
+                                href="assets/images/gallery/full/IMG_6091.jpg"
+                                data-caption="Laundry room"
+                                ><img
+                                    src="assets/images/gallery/thumbs/IMG_6091.jpg"
+                                    alt="Laundry room"
+                                    loading="lazy"
+                                    width="640"
+                                    height="427"
+                            /></a>
+                            <figcaption>Hallways &amp; More</figcaption>
+                        </figure>
+                        <figure class="gal-item" data-cat="more">
+                            <a
+                                href="assets/images/gallery/full/IMG_6058.jpg"
+                                data-caption="Laundry room with storage"
+                                ><img
+                                    src="assets/images/gallery/thumbs/IMG_6058.jpg"
+                                    alt="Laundry room with storage"
+                                    loading="lazy"
+                                    width="640"
+                                    height="427"
+                            /></a>
+                            <figcaption>Hallways &amp; More</figcaption>
+                        </figure>
+                        <figure class="gal-item" data-cat="more">
+                            <a
+                                href="assets/images/gallery/full/IMG_6084.jpg"
+                                data-caption="Garage"
+                                ><img
+                                    src="assets/images/gallery/thumbs/IMG_6084.jpg"
+                                    alt="Garage"
+                                    loading="lazy"
+                                    width="640"
+                                    height="427"
+                            /></a>
+                            <figcaption>Hallways &amp; More</figcaption>
+                        </figure>
+                        <figure class="gal-item" data-cat="more">
+                            <a
+                                href="assets/images/gallery/full/IMG_6056.jpg"
+                                data-caption="Garage with extra space"
+                                ><img
+                                    src="assets/images/gallery/thumbs/IMG_6056.jpg"
+                                    alt="Garage with extra space"
+                                    loading="lazy"
+                                    width="640"
+                                    height="427"
+                            /></a>
+                            <figcaption>Hallways &amp; More</figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ================= TOUR BANNER ================= -->
+            <section class="tour">
+                <div class="tour-frame reveal">
+                    <h2>See it for yourself</h2>
+                    <span
+                        class="goldrule"
+                        aria-hidden="true"
+                        style="margin: 26px auto 0; width: 110px"
+                    ></span>
+                    <p class="phones">
+                        <a href="tel:7072073486">707-207-3486</a> /
+                        <a href="tel:7075340683">707-534-0683</a>
+                    </p>
+                    <p class="sub">
+                        Photos only tell part of the story. Come visit and meet
+                        our caregivers.
+                    </p>
+                    <a class="btn btn-gold" href="index.html#contact"
+                        >Schedule a Personal Tour</a
+                    >
+                </div>
+            </section>
+        </main>
+
+        <!-- ================= LIGHTBOX ================= -->
+        <div
+            class="lightbox"
+            id="lightbox"
+            role="dialog"
+            aria-modal="true"
+            aria-label="Photo viewer"
+            hidden
+        >
+            <button
+                type="button"
+                class="lb-close"
+                aria-label="Close photo viewer"
+            >
+                &times;
+            </button>
+            <button type="button" class="lb-prev" aria-label="Previous photo">
+                &#8249;
+            </button>
+            <figure class="lb-figure">
+                <img class="lb-img" src="" alt="" />
+                <figcaption class="lb-caption">
+                    <span class="lb-text"></span><span class="lb-count"></span>
+                </figcaption>
+            </figure>
+            <button type="button" class="lb-next" aria-label="Next photo">
+                &#8250;
+            </button>
+        </div>
+
+        <!-- ================= FOOTER ================= -->
+        <div class="goldbar" aria-hidden="true"></div>
+        <footer class="site-footer">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-brand">
+                        <img
+                            class="footer-logo"
+                            src="assets/images/logo.png"
+                            alt="A & L Loving Care Home logo"
+                        />
+                        <p class="goldtext">
+                            Where your loved ones feel at home.
+                        </p>
+                    </div>
+                    <div class="footer-col">
+                        <h4>01 Menu</h4>
+                        <nav aria-label="Footer">
+                            <a href="index.html#about">About</a>
+                            <a href="index.html#services">Services</a>
+                            <a href="index.html#tour">Our Home</a>
+                            <a href="gallery.html">Gallery</a>
+                            <a href="index.html#why">Why Choose Us</a>
+                            <a href="index.html#contact">Contact</a>
+                        </nav>
+                    </div>
+                    <div class="footer-col">
+                        <h4>02 Visit</h4>
+                        <p>
+                            204 Keyes Lane<br />Suisun City, CA 94585<br />Licensed
+                            6-Bed RCFE
+                        </p>
+                    </div>
+                    <div class="footer-col">
+                        <h4>03 Contact</h4>
+                        <a href="tel:7072073486">Home: 707-207-3486</a>
+                        <a href="tel:7075340683">Cell: 707-534-0683</a>
+                        <a href="mailto:aandllovingcarehome@gmail.com"
+                            >aandllovingcarehome@gmail.com</a
+                        >
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <span
+                        >© <span id="year">2026</span> A &amp; L Loving Care
+                        Home. All rights reserved.</span
+                    >
+                    <span>Compassion · Dignity · Family</span>
+                </div>
+            </div>
+        </footer>
+
+        <script src="js/main.js"></script>
+    </body>
+</html>
